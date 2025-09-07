@@ -1,86 +1,73 @@
-﻿using Microsoft.AspNetCore.Authorization;
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.AspNetCore.SignalR;
-using System.Linq;
-using System.Security.Claims;
-using System.Threading.Tasks;
 using TruYum.Api.Data;
-using TruYum.Api.Hubs;
 using TruYum.Api.Models;
 
 namespace TruYum.Api.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
-    [Authorize]
     public class OrdersController : ControllerBase
     {
         private readonly AppDbContext _db;
-        private readonly IHubContext<NotificationHub> _hub;
-        public OrdersController(AppDbContext db, IHubContext<NotificationHub> hub) { _db = db; _hub = hub; }
-        private int UserId => int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
+        public OrdersController(AppDbContext db) { _db = db; }
 
-        [HttpPost("place")]
-        public async Task<IActionResult> PlaceOrder()
+        // 🔹 Place a new order
+        [HttpPost]
+        public async Task<IActionResult> PlaceOrder([FromBody] Order order)
         {
-            var cart = await _db.Carts
-                .Include(c => c.Items).ThenInclude(i => i.MenuItem)
-                .FirstOrDefaultAsync(c => c.UserId == UserId);
+            if (order == null || order.Items == null || order.Items.Count == 0)
+                return BadRequest("Order must contain at least one item");
 
-            if (cart == null || !cart.Items.Any()) return BadRequest("Cart empty");
-
-            var order = new Order
+            foreach (var item in order.Items)
             {
-                UserId = UserId,
-                PlacedAt = System.DateTime.UtcNow,
-                Items = cart.Items.Select(i => new OrderItem
-                {
-                    MenuItemId = i.MenuItemId,
-                    MenuItemName = i.MenuItem!.Name,
-                    MenuItemPrice = i.MenuItem.Price,
-                    Quantity = i.Quantity
-                }).ToList()
-            };
-            order.Total = order.Items.Sum(it => it.MenuItemPrice * it.Quantity);
+                if (item.Quantity <= 0) item.Quantity = 1;   // default quantity = 1
+                if (item.Price <= 0) return BadRequest($"Invalid price for {item.Name}");
+            }
+
+            order.PlacedAt = DateTime.UtcNow;
+            order.Status = "Confirmed";
 
             _db.Orders.Add(order);
-
-            // clear cart
-            _db.CartItems.RemoveRange(cart.Items);
             await _db.SaveChangesAsync();
 
-            var orderDto = new
+            return Ok(new
             {
-                order.Id,
-                order.PlacedAt,
-                order.Total,
-                order.Status,
-                Items = order.Items.Select(it => new { it.MenuItemName, it.MenuItemPrice, it.Quantity })
-            };
-
-            await _hub.Clients.Group($"user{UserId}").SendAsync("OrderPlaced", orderDto);
-
-            var emptyCartDto = new { Id = cart.Id, UserId = cart.UserId, Items = new object[0] };
-            await _hub.Clients.Group($"user{UserId}").SendAsync("CartUpdated", emptyCartDto);
-
-            return Ok(orderDto);
+                message = "Order placed successfully ✅",
+                orderId = order.Id,
+                status = order.Status,
+                placedAt = order.PlacedAt,
+                eta = $"{order.EstimatedMinutes} minutes",
+                deliveryPartner = new
+                {
+                    name = order.DeliveryPartner ?? "Ravi Kumar",
+                    phone = order.DeliveryPhone ?? "+91-9876543210",
+                    vehicle = order.DeliveryVehicle ?? "Bike - KA01AB1234"
+                }
+            });
         }
 
-        [HttpGet("history")]
-        public async Task<IActionResult> History()
+        // 🔹 Get single order by Id
+        [HttpGet("{id}")]
+        public async Task<IActionResult> GetOrder(int id)
+        {
+            var order = await _db.Orders
+                .Include(o => o.Items)
+                .FirstOrDefaultAsync(o => o.Id == id);
+
+            if (order == null) return NotFound("Order not found");
+
+            return Ok(order);
+        }
+
+        // 🔹 Get all orders (for Admin)
+        [HttpGet]
+        public async Task<IActionResult> GetAllOrders()
         {
             var orders = await _db.Orders
-                .Where(o => o.UserId == UserId)
+                .Include(o => o.Items)
                 .OrderByDescending(o => o.PlacedAt)
-                .Select(o => new
-                {
-                    o.Id,
-                    o.PlacedAt,
-                    o.Total,
-                    o.Status,
-                    Items = o.Items.Select(i => new { i.MenuItemName, i.MenuItemPrice, i.Quantity })
-                }).ToListAsync();
+                .ToListAsync();
 
             return Ok(orders);
         }

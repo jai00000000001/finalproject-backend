@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\91636\\trainingproject-TruYum-UpdatedBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F3A8778-237B-4A37-0D94-D981ACEBA05D}|TruYum.csproj|c:\\users\\91636\\trainingproject-truyum-updatedbackend\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F3A8778-237B-4A37-0D94-D981ACEBA05D}|TruYum.csproj|solutionrelative:controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F3A8778-237B-4A37-0D94-D981ACEBA05D}|TruYum.csproj|c:\\users\\91636\\trainingproject-truyum-updatedbackend\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F3A8778-237B-4A37-0D94-D981ACEBA05D}|TruYum.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F3A8778-237B-4A37-0D94-D981ACEBA05D}|TruYum.csproj|c:\\users\\91636\\trainingproject-truyum-updatedbackend\\migrations\\20250907080701_addorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F3A8778-237B-4A37-0D94-D981ACEBA05D}|TruYum.csproj|solutionrelative:migrations\\20250907080701_addorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F3A8778-237B-4A37-0D94-D981ACEBA05D}|TruYum.csproj|c:\\users\\91636\\trainingproject-truyum-updatedbackend\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F3A8778-237B-4A37-0D94-D981ACEBA05D}|TruYum.csproj|solutionrelative:context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F3A8778-237B-4A37-0D94-D981ACEBA05D}|TruYum.csproj|c:\\users\\91636\\trainingproject-truyum-updatedbackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F3A8778-237B-4A37-0D94-D981ACEBA05D}|TruYum.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F3A8778-237B-4A37-0D94-D981ACEBA05D}|TruYum.csproj|c:\\users\\91636\\trainingproject-truyum-updatedbackend\\controllers\\menuitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F3A8778-237B-4A37-0D94-D981ACEBA05D}|TruYum.csproj|solutionrelative:controllers\\menuitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F3A8778-237B-4A37-0D94-D981ACEBA05D}|TruYum.csproj|c:\\users\\91636\\trainingproject-truyum-updatedbackend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F3A8778-237B-4A37-0D94-D981ACEBA05D}|TruYum.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20250907080701_AddOrders.cs",
+              "DocumentMoniker": "C:\\Users\\91636\\trainingproject-TruYum-UpdatedBackend\\Migrations\\20250907080701_AddOrders.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250907080701_AddOrders.cs",
+              "ToolTip": "C:\\Users\\91636\\trainingproject-TruYum-UpdatedBackend\\Migrations\\20250907080701_AddOrders.cs",
+              "RelativeToolTip": "Migrations\\20250907080701_AddOrders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:14:48.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\91636\\trainingproject-TruYum-UpdatedBackend\\models\\User.cs",
+              "RelativeDocumentMoniker": "models\\User.cs",
+              "ToolTip": "C:\\Users\\91636\\trainingproject-TruYum-UpdatedBackend\\models\\User.cs",
+              "RelativeToolTip": "models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T08:41:23.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\91636\\trainingproject-TruYum-UpdatedBackend\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\91636\\trainingproject-TruYum-UpdatedBackend\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T08:01:07.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\91636\\trainingproject-TruYum-UpdatedBackend\\context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\91636\\trainingproject-TruYum-UpdatedBackend\\context\\AppDbContext.cs",
+              "RelativeToolTip": "context\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:58:26.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\91636\\trainingproject-TruYum-UpdatedBackend\\models\\Order.cs",
+              "RelativeDocumentMoniker": "models\\Order.cs",
+              "ToolTip": "C:\\Users\\91636\\trainingproject-TruYum-UpdatedBackend\\models\\Order.cs",
+              "RelativeToolTip": "models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:57:24.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\91636\\trainingproject-TruYum-UpdatedBackend\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\91636\\trainingproject-TruYum-UpdatedBackend\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:30:11.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MenuItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\91636\\trainingproject-TruYum-UpdatedBackend\\Controllers\\MenuItemsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MenuItemsController.cs",
+              "ToolTip": "C:\\Users\\91636\\trainingproject-TruYum-UpdatedBackend\\Controllers\\MenuItemsController.cs",
+              "RelativeToolTip": "Controllers\\MenuItemsController.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAAAKMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T07:19:18.923Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
